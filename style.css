@@ -1,0 +1,35 @@
+body {
+    background-color: deepskyblue;
+    height: 100%;
+}
+
+.main_div {
+    position: absolute;
+    width: 800px;
+    margin: 200px 300px;
+    text-align: center;
+    border: 7px solid blueviolet;
+    border-radius: 100px;
+    color: black;
+    font-size: 1.3em;
+    font-weight: 100;
+    text-transform: uppercase;
+}
+#hours,#minutes,#seconds{
+    font-size: 3em;
+    font-weight: 400;
+}
+button {
+    background-color: deepskyblue;
+    color: black;
+    padding: 7px 9px;
+    margin-bottom: 10px;
+    border-radius: 25px;
+}
+button:hover {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+
